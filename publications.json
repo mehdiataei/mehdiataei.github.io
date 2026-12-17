@@ -312,6 +312,15 @@
       "image": "https://arxiv.org/html/2612.13879v1/fig_overview.png"
     },
     {
+      "title": "Scalable Simulation of Humanoid Walking on Sand with Learned Contact",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "authors": ["M. A. Nabian", "M. Ataei", "J. Kamohara", "C. Schwarke", "Y. Guo", "Y. Narang", "G. Daviet", "S. Choudhry"],
+      "type": "preprint",
+      "link": "https://arxiv.org/abs/2612.12146",
+      "image": "https://arxiv.org/html/2612.12146v1/lead.png"
+    },
+    {
       "title": "AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics",
       "venue": "arXiv preprint",
       "year": 2026,
