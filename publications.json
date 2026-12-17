@@ -65,25 +65,29 @@
   ],
   "datasets": [
     {
-      "name": "Zero-To-CAD Qwen3-VL-2B",
-      "kind": "Model",
-      "downloads": "131,090 all-time",
-      "link": "https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B",
-      "description": "Vision-language model (based on Qwen3-VL-2B) fine-tuned on the Zero-to-CAD dataset to reconstruct editable parametric CAD programs directly from multi-view images. Most-downloaded model in Autodesk AI Lab’s public Hugging Face organization."
-    },
-    {
       "name": "Zero-to-CAD",
       "kind": "Dataset",
-      "downloads": "270K+ combined all-time",
+      "downloads": "273,673",
       "link": "https://huggingface.co/collections/ADSKAILab/zero-to-cad",
-      "description": "Executable CAD construction sequences synthesized in CadQuery without real construction-history data. The 1M and 100K releases rank #1 and #2 by all-time dataset downloads in Autodesk AI Lab’s public Hugging Face organization."
+      "description": "Synthetic CadQuery programs for training CAD models.",
+      "scope": " across the 1M and 100K releases",
+      "rank": "Autodesk AI Lab’s two most-downloaded datasets."
     },
     {
       "name": "AeroZoo",
       "kind": "Dataset",
-      "downloads": "18,545 all-time",
+      "downloads": "18,545",
       "link": "https://huggingface.co/datasets/nvidia/AeroZoo",
-      "description": "NVIDIA benchmark of high-fidelity CFD simulations for testing aerodynamics models across diverse 3D geometries."
+      "description": "NVIDIA’s benchmark for predicting airflow around 3D shapes.",
+      "rank": "Most-liked on Hugging Face under both the CFD and Physics-AI tags."
+    },
+    {
+      "name": "Zero-To-CAD Qwen3-VL-2B",
+      "kind": "Model",
+      "downloads": "131,090",
+      "link": "https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B",
+      "description": "Reconstructs editable CAD programs from multiple views of an object.",
+      "rank": "Autodesk AI Lab’s most-downloaded model."
     },
     {
       "name": "MechaFormer",
