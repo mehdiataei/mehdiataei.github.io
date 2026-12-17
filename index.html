@@ -7,24 +7,25 @@
     <meta name="description" content="Mehdi Ataei — Senior Physics-Machine Learning Engineer at NVIDIA. Research on AI for CAE, neural robot dynamics, and scientific machine learning.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400..600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=Inter:wght@400..600&display=swap" rel="stylesheet">
     <style>
         :root {
-            color-scheme: dark;
-            --ground: #0c0c0c;
-            --surface: #161616;
-            --ink: #ededed;
-            --text-2: #a8a8a8;
-            --muted: #707070;
-            --faint: #4a4a4a;
-            --rule: #232323;
-            --well: #1c1c1c;
-            --well-2: #262626;
-            --level: #5cc28b;
-            --card-shadow: 0 0 0 1px rgb(255 255 255 / .06);
-            --card-shadow-hover: 0 0 0 1px rgb(255 255 255 / .14);
+            color-scheme: light;
+            --ground: #faf8f2;
+            --surface: #f3eee4;
+            --ink: #29251f;
+            --text-2: #51483e;
+            --muted: #675c50;
+            --faint: #796658;
+            --rule: #ded4c6;
+            --well: #eee5d7;
+            --well-2: #e9decf;
+            --level: #3f684f;
+            --card-shadow: 0 0 0 1px rgb(60 42 26 / .12);
+            --card-shadow-hover: 0 0 0 1px rgb(60 42 26 / .26);
             --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-            --serif: "EB Garamond", Georgia, serif;
+            --serif: "Source Serif 4", Georgia, serif;
+            --accent: #994b36;
             --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
             --column: 560px;
             --rail: 176px;
@@ -64,14 +65,15 @@
         .topnav .main { padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
         .nav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; list-style: none; }
         .nav a { color: var(--muted); text-decoration: none; transition: color .3s ease; }
-        .nav a:hover, .nav a.active { color: var(--ink); }
+        .nav a:hover, .nav a.active { color: var(--accent); }
+        a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
         /* ===== Masthead ===== */
         .masthead { padding-top: 40px; align-items: center; }
         .portrait { width: var(--rail); display: flex; justify-content: flex-start; }
         .portrait img { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; display: block; box-shadow: var(--card-shadow); }
         .title-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-        h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 38px; letter-spacing: -.005em; }
+        h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 5.4vw, 50px); line-height: 1.08; letter-spacing: -.035em; }
         .socials { display: flex; gap: 12px; }
         .socials a { color: var(--muted); display: inline-flex; transition: color .3s ease; }
         .socials a:hover { color: var(--ink); }
@@ -88,12 +90,13 @@
         #about { margin-top: 36px; }
         .section-head { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; }
         .section-head::after { content: ''; order: 1; flex: 1; height: 1px; background: var(--rule); }
-        h2 { margin: 0; font-size: 14px; line-height: 20.5px; font-weight: 550; white-space: nowrap; }
+        h2 { margin: 0; font-family: var(--serif); font-size: 22px; line-height: 1.2; font-weight: 500; white-space: nowrap; }
         .section-index { order: 2; color: var(--muted); font-family: var(--serif); font-size: 16px; font-style: italic; font-variant-numeric: lining-nums tabular-nums; }
         .section-tools { order: 3; }
         p { margin: 0 0 12px; }
         .prose p { color: var(--ink); }
-        .prose p:first-child { font-size: 15px; line-height: 22px; }
+        .prose p:first-child { font-size: 16px; line-height: 1.55; margin: 0; }
+        .prose a { color: var(--accent); }
         .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
         .pill { font-family: var(--mono); font-size: 11.5px; line-height: 18px; padding: 1px 7px; border-radius: 5px; background: var(--well); color: var(--text-2); }
 
@@ -169,6 +172,15 @@
         .table .t-kind { display: block; color: var(--muted); font-size: 13px; }
         .table .t-desc { color: var(--text-2); }
         .table .t-dl { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+        .dataset-highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 8px; }
+        .dataset-highlight { padding: 17px 18px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); }
+        .dataset-highlight h3 { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.2; font-weight: 500; }
+        .dataset-highlight h3 a { text-decoration-color: transparent; }
+        .dataset-highlight h3 a:hover { text-decoration-color: var(--accent); }
+        .dataset-highlight .metric { margin: 12px 0 4px; font-size: 15px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+        .dataset-highlight .detail { margin: 0; color: var(--text-2); font-size: 13px; }
+        .dataset-stats-date { margin: 0 0 18px; color: var(--muted); font-size: 12px; }
+        @media (max-width: 540px) { .dataset-highlights { grid-template-columns: minmax(0, 1fr); } }
         .aside { color: var(--muted); margin-top: 14px; }
 
         footer { margin-top: 96px; }
@@ -259,12 +271,7 @@
                 <div class="main">
                     <div class="section-head"><h2>About Me</h2><span class="section-index">01</span></div>
                     <div class="prose">
-                        <p>I work at the intersection of physics, AI, and engineering. At <a href="https://www.nvidia.com/" target="_blank" rel="noopener">NVIDIA</a>, I'm a Senior Physics-Machine Learning Engineer on the <a href="https://developer.nvidia.com/physicsnemo" target="_blank" rel="noopener">PhysicsNeMo</a> team, working on scalable physics-AI frameworks for scientific computing and engineering. My current focus is AI for CAE, neural robot dynamics, and scalable reinforcement learning for robotic applications.</p>
-                        <p>Before NVIDIA, I spent five years at <a href="https://www.autodesk.com/" target="_blank" rel="noopener">Autodesk</a> as a Principal AI Research Scientist, most recently in the <a href="https://www.research.autodesk.com/research-areas/science/ai-lab/" target="_blank" rel="noopener">Autodesk AI Lab</a>, where I worked on large-scale training of vision-language models along with fine-tuning and distillation techniques. More broadly, I led research on generative and agentic AI for engineering design, spanning transformer-based models for mechanical assembly and kinematic mechanism synthesis, multi-agent LLM frameworks for design applications, and simulation-feedback fine-tuning of generative design models. During that time I also created <a href="https://github.com/Autodesk/XLB" target="_blank" rel="noopener">XLB</a>, a differentiable lattice-Boltzmann library in JAX and NVIDIA Warp.</p>
-                        <p>I hold a Ph.D. in Computational Physics from the University of Toronto and was a Postgraduate Affiliate at the <a href="https://vectorinstitute.ai/" target="_blank" rel="noopener">Vector Institute</a>. I earned my B.Sc. in Mechanical Engineering from Sharif University of Technology and have taught AI and machine learning at the University of Toronto and York University.</p>
-                    </div>
-                    <div class="pills" aria-label="Keywords">
-                        <span class="pill">AI for CAE</span><span class="pill">neural robot dynamics</span><span class="pill">scalable RL for robotics</span><span class="pill">physics-AI</span><span class="pill">lattice Boltzmann</span><span class="pill">differentiable simulation</span><span class="pill">generative design</span><span class="pill">vision-language models</span><span class="pill">agentic systems</span>
+                        <p>I work on simulation and machine learning at <a href="https://developer.nvidia.com/physicsnemo" target="_blank" rel="noopener">NVIDIA PhysicsNeMo</a>, mostly for engineering and robotics. Before that I was at Autodesk AI Lab, where I started <a href="https://github.com/Autodesk/XLB" target="_blank" rel="noopener">XLB</a>.</p>
                     </div>
                 </div>
             </section>
@@ -292,6 +299,8 @@
             <section class="section row" id="models">
                 <div class="main">
                     <div class="section-head"><h2>Datasets &amp; Models</h2><span class="section-index">06</span></div>
+                    <div class="dataset-highlights" id="dataset-highlights" aria-label="Featured datasets"></div>
+                    <p class="dataset-stats-date">All-time Hugging Face downloads, December 2026.</p>
                     <table class="table"><tbody id="datasets"></tbody></table>
                 </div>
             </section>
@@ -343,6 +352,7 @@
             renderFilters(data.publications);
             renderPublications('all');
             renderPatents(data.patents);
+            renderDatasetHighlights(data.datasets || []);
             renderTable('datasets', data.datasets || []);
             renderTable('opensource', data.openSource || []);
             if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
@@ -405,15 +415,33 @@
         function renderPatents(patents) {
             document.getElementById('patents').innerHTML = patents.map(p => {
                 const granted = !/App/.test(p.number);
+                const links = p.links ? p.links.map(l => [l.label, l.url]) : (p.link ? [['Google Patents', p.link]] : []);
                 return `<li class="entry row">
                     ${figure(p)}
                     <div class="main">
                         <h3 class="entry-title">${p.link ? `<a href="${p.link}" target="_blank" rel="noopener">${p.title}</a>` : p.title}</h3>
                         <div class="authors">${people(p.inventors)}</div>
                         <div class="venue">${granted ? 'Granted' : 'Application'} · <span class="v">${p.number}</span></div>
-                        ${p.link ? linkList([['Google Patents', p.link]]) : ''}
+                        ${linkList(links)}
                     </div>
                 </li>`;
+            }).join('');
+        }
+
+        function renderDatasetHighlights(rows) {
+            const features = [
+                ['Zero-to-CAD', 'downloads across the 1M and 100K datasets', '#1 and #2 datasets by downloads in Autodesk AI Lab’s Hugging Face organization.'],
+                ['AeroZoo', 'dataset downloads', 'NVIDIA benchmark for machine learning in aerodynamics.']
+            ];
+            document.getElementById('dataset-highlights').innerHTML = features.map(([name, unit, detail]) => {
+                const dataset = rows.find(row => row.name === name);
+                if (!dataset) return '';
+                const count = dataset.downloads.split(' ')[0];
+                return `<article class="dataset-highlight">
+                    <h3><a href="${dataset.link}" target="_blank" rel="noopener">${name}</a></h3>
+                    <p class="metric">${count} ${unit}</p>
+                    <p class="detail">${detail}</p>
+                </article>`;
             }).join('');
         }
 

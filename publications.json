@@ -67,16 +67,23 @@
     {
       "name": "Zero-To-CAD Qwen3-VL-2B",
       "kind": "Model",
-      "downloads": "130k+",
+      "downloads": "131,090 all-time",
       "link": "https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B",
-      "description": "Vision-language model (based on Qwen3-VL-2B) fine-tuned on the Zero-to-CAD dataset to reconstruct editable parametric CAD programs directly from multi-view images"
+      "description": "Vision-language model (based on Qwen3-VL-2B) fine-tuned on the Zero-to-CAD dataset to reconstruct editable parametric CAD programs directly from multi-view images. Most-downloaded model in Autodesk AI Lab’s public Hugging Face organization."
     },
     {
       "name": "Zero-to-CAD",
       "kind": "Dataset",
-      "downloads": "85k+",
+      "downloads": "270K+ combined all-time",
       "link": "https://huggingface.co/collections/ADSKAILab/zero-to-cad",
-      "description": "Datasets (1M and 100K subsets) of executable CAD construction sequences synthesized via an agentic LLM in a CadQuery environment. No real construction-history data used."
+      "description": "Executable CAD construction sequences synthesized in CadQuery without real construction-history data. The 1M and 100K releases rank #1 and #2 by all-time dataset downloads in Autodesk AI Lab’s public Hugging Face organization."
+    },
+    {
+      "name": "AeroZoo",
+      "kind": "Dataset",
+      "downloads": "18,545 all-time",
+      "link": "https://huggingface.co/datasets/nvidia/AeroZoo",
+      "description": "NVIDIA benchmark of high-fidelity CFD simulations for testing aerodynamics models across diverse 3D geometries."
     },
     {
       "name": "MechaFormer",
@@ -132,6 +139,12 @@
       "link": "https://patents.google.com/patent/US20260148532A1/en"
     },
     {
+      "title": "Enhancing physical reasoning in vision-language models using procedural synthetic data generation",
+      "inventors": ["M. Ataei", "V. Balazadeh", "H. Cheong", "A. Khasahmadi"],
+      "number": "US Patent App. 19/402,852",
+      "link": "https://patents.google.com/patent/US20260148110A1/en"
+    },
+    {
       "title": "Multi-region constraint enforcement in deep neural networks",
       "inventors": ["M. Ataei", "H. Cheong", "A. Butscher"],
       "number": "US Patent App. 19/427,627",
@@ -141,9 +154,23 @@
     {
       "title": "Training design generative models using simulation",
       "inventors": ["H. Cheong", "M. Ataei", "A. Khasahmadi", "P. Jayaraman"],
-      "number": "US Patent App. 19/450,600",
+      "number": "US Patent Apps. 19/450,598, 19/450,600, and 19/450,602",
       "image": "public/figures/patent-US20260228628A1.webp",
-      "link": "https://patents.google.com/patent/US20260228628A1/en"
+      "link": "https://patents.google.com/patent/US20260228628A1/en",
+      "links": [
+        {
+          "label": "US20260228627A1",
+          "url": "https://patents.google.com/patent/US20260228627A1/en"
+        },
+        {
+          "label": "US20260228628A1",
+          "url": "https://patents.google.com/patent/US20260228628A1/en"
+        },
+        {
+          "label": "US20260228557A1",
+          "url": "https://patents.google.com/patent/US20260228557A1/en"
+        }
+      ]
     },
     {
       "title": "Pareto front generation using design generative models",
@@ -197,9 +224,23 @@
     {
       "title": "Techniques for enabling conversational user interfaces for simulation applications via language models",
       "inventors": ["M. Ataei", "H. Salehipour", "A. Tessier"],
-      "number": "US Patent App. 18/750,783",
+      "number": "US Patent Apps. 18/750,773, 18/750,777, and 18/750,783",
       "image": "public/figures/patent-US20250028881A1.webp",
-      "link": "https://patents.google.com/patent/US20250028881A1/en"
+      "link": "https://patents.google.com/patent/US20250028882A1/en",
+      "links": [
+        {
+          "label": "US20250028880A1",
+          "url": "https://patents.google.com/patent/US20250028880A1/en"
+        },
+        {
+          "label": "US20250028881A1",
+          "url": "https://patents.google.com/patent/US20250028881A1/en"
+        },
+        {
+          "label": "US20250028882A1",
+          "url": "https://patents.google.com/patent/US20250028882A1/en"
+        }
+      ]
     },
     {
       "title": "Machine learning approach to piecewise linear interface construction",
@@ -224,6 +265,20 @@
     }
   ],
   "publications": [
+    {
+      "title": "DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "authors": ["M. A. Nabian", "A. Matveev", "M. Ataei", "R. Ranade", "A. Ghasemi", "I. Shokar", "D. Wheater", "S. Thakar", "T. McDevitt", "S. Choudhry"],
+      "type": "preprint",
+      "link": "https://arxiv.org/abs/2612.13879",
+      "links": [
+        {
+          "label": "PhysicsNeMo",
+          "url": "https://docs.nvidia.com/physicsnemo/26.11/physicsnemo/examples/structural_mechanics/crash/README.html"
+        }
+      ]
+    },
     {
       "title": "FlashNeRD: Performance-First Contact-Rich Neural Robot Dynamics",
       "venue": "arXiv preprint",
