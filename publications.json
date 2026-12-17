@@ -67,7 +67,7 @@
     {
       "name": "Zero-to-CAD",
       "kind": "Dataset",
-      "downloads": "273,673",
+      "downloads": "+273k",
       "link": "https://huggingface.co/collections/ADSKAILab/zero-to-cad",
       "description": "Synthetic CadQuery programs for training CAD models.",
       "scope": " across the 1M and 100K releases",
@@ -76,7 +76,7 @@
     {
       "name": "AeroZoo",
       "kind": "Dataset",
-      "downloads": "18,545",
+      "downloads": "+18k",
       "link": "https://huggingface.co/datasets/nvidia/AeroZoo",
       "description": "NVIDIA’s benchmark for predicting airflow around 3D shapes.",
       "rank": "Most-liked on Hugging Face under both the CFD and Physics-AI tags."
@@ -84,7 +84,7 @@
     {
       "name": "Zero-To-CAD Qwen3-VL-2B",
       "kind": "Model",
-      "downloads": "131,090",
+      "downloads": "+131k",
       "link": "https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B",
       "description": "Reconstructs editable CAD programs from multiple views of an object.",
       "rank": "Autodesk AI Lab’s most-downloaded model."
@@ -116,6 +116,12 @@
   ],
   "openSource": [
     {
+      "name": "Newton Neural",
+      "role": "Maintainer and co-founder",
+      "link": "https://github.com/newton-physics/newton-neural",
+      "description": "Neural simulation models and tools for the Newton physics engine."
+    },
+    {
       "name": "PhysicsNeMo",
       "role": "Member",
       "link": "https://github.com/NVIDIA/physicsnemo",
@@ -146,7 +152,8 @@
       "title": "Enhancing physical reasoning in vision-language models using procedural synthetic data generation",
       "inventors": ["M. Ataei", "V. Balazadeh", "H. Cheong", "A. Khasahmadi"],
       "number": "US Patent App. 19/402,852",
-      "link": "https://patents.google.com/patent/US20260148110A1/en"
+      "link": "https://patents.google.com/patent/US20260148110A1/en",
+      "image": "public/figures/patent-US20260148110A1.png"
     },
     {
       "title": "Multi-region constraint enforcement in deep neural networks",
@@ -216,7 +223,17 @@
       "inventors": ["H. Cheong", "M. Ataei", "P. Jayaraman", "Y. Etesam"],
       "number": "US Patent Apps. 19/262,805 and 19/262,792",
       "image": "public/figures/patent-US20260057240A1.webp",
-      "link": "https://patents.google.com/patent/US20260057240A1/en"
+      "link": "https://patents.google.com/patent/US20260057240A1/en",
+      "links": [
+        {
+          "label": "US20260057240A1",
+          "url": "https://patents.google.com/patent/US20260057240A1/en"
+        },
+        {
+          "label": "US20260057152A1",
+          "url": "https://patents.google.com/patent/US20260057152A1/en"
+        }
+      ]
     },
     {
       "title": "Generating mechanical assemblies using hybrid search algorithms and transformer models",
@@ -251,7 +268,17 @@
       "inventors": ["M. Ataei", "M. Bussmann"],
       "number": "US Patents 11,250,186 and 12,547,798",
       "image": "public/figures/patent-US11250186B2.webp",
-      "link": "https://patents.google.com/patent/US11250186B2/en"
+      "link": "https://patents.google.com/patent/US11250186B2/en",
+      "links": [
+        {
+          "label": "US11250186B2",
+          "url": "https://patents.google.com/patent/US11250186B2/en"
+        },
+        {
+          "label": "US12547798B2",
+          "url": "https://patents.google.com/patent/US12547798B2/en"
+        }
+      ]
     },
     {
       "title": "Memory-efficient encoding and decoding of boundary conditions in the lattice Boltzmann method",
@@ -280,6 +307,22 @@
         {
           "label": "PhysicsNeMo",
           "url": "https://docs.nvidia.com/physicsnemo/26.11/physicsnemo/examples/structural_mechanics/crash/README.html"
+        }
+      ],
+      "image": "https://arxiv.org/html/2612.13879v1/fig_overview.png"
+    },
+    {
+      "title": "AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "authors": ["P. Sharpe", "C. Gonzales", "C. Adams", "M. Ataei", "S. Choudhry"],
+      "type": "preprint",
+      "link": "https://arxiv.org/abs/2611.17152",
+      "image": "https://arxiv.org/html/2611.17152v2/zoo.png",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/nvidia/AeroZoo"
         }
       ]
     },

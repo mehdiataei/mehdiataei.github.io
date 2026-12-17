@@ -342,7 +342,7 @@
         }
 
         async function loadData() {
-            const data = await (await fetch('publications.json?v=20261217')).json();
+            const data = await (await fetch('publications.json?v=20261217b')).json();
             window.publications = data.publications;
             const exp = data.experience || [];
             renderTimeline('experience-list', exp.filter(e => e.category !== 'teaching'));
