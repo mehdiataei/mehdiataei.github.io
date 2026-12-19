@@ -565,6 +565,15 @@
       "linkLabel": "Talk"
     },
     {
+      "title": "A hybrid lattice Boltzmann-molecular dynamics-immersed boundary method model for the simulation of composite foams",
+      "venue": "Computational Mechanics",
+      "year": 2022,
+      "authors": ["M. Ataei", "E. Pirmorad", "F. Costa", "S. Han", "C.B. Park", "M. Bussmann"],
+      "link": "https://doi.org/10.1007/s00466-021-02136-9",
+      "type": "journal",
+      "image": "public/figures/composite-foams.webp"
+    },
+    {
       "title": "Data Shift in Machine Learning and Potential Remedies",
       "venue": "ECML-PKDD (Tutorial)",
       "year": 2021,
