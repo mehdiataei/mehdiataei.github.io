@@ -85,9 +85,10 @@
       "name": "Zero-To-CAD Qwen3-VL-2B",
       "kind": "Model",
       "downloads": "+131k",
+      "scope": " all-time on Hugging Face",
       "link": "https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B",
       "description": "Reconstructs editable CAD programs from multiple views of an object.",
-      "rank": "Autodesk AI Lab’s most-downloaded model."
+      "rank": "Most-downloaded model tagged CAD on Hugging Face (as of Dec. 21, 2026)."
     },
     {
       "name": "MechaFormer",
