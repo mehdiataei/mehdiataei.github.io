@@ -67,7 +67,7 @@
     {
       "name": "Zero-to-CAD",
       "kind": "Dataset",
-      "downloads": "+273k",
+      "downloads": "+280k",
       "link": "https://huggingface.co/collections/ADSKAILab/zero-to-cad",
       "description": "Synthetic CadQuery programs for training CAD models.",
       "scope": " across the 1M and 100K releases",
