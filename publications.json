@@ -374,6 +374,10 @@
         {
           "label": "Model",
           "url": "https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B"
+        },
+        {
+          "label": "ICLR 2027 presentation confirmed (J2C)",
+          "url": "https://iclr.cc/public/JournalToConference"
         }
       ]
     },
