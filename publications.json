@@ -343,7 +343,7 @@
       "authors": ["M. Ataei", "M. A. Nabian", "J. Xu", "M. Macklin", "Y. Narang", "E. Heiden", "O. Zhang", "et al."],
       "link": "https://arxiv.org/abs/2610.09130",
       "type": "preprint",
-      "image": "public/figures/flashnerd.webp"
+      "image": "public/figures/flashnerd-wallclock.svg"
     },
     {
       "title": "Generative Artificial Intelligence for Classification, Prediction, and Discovery of Consumer Product Recalls",
