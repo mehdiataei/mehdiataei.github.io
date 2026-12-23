@@ -94,8 +94,8 @@
         .section-index { order: 2; color: var(--muted); font-family: var(--serif); font-size: 16px; font-style: italic; font-variant-numeric: lining-nums tabular-nums; }
         .section-tools { order: 3; }
         p { margin: 0 0 12px; }
-        .prose p { color: var(--ink); }
-        .prose p:first-child { font-size: 16px; line-height: 1.55; margin: 0; }
+        .prose p { color: var(--ink); font-size: 16px; line-height: 1.55; margin: 0; }
+        .prose p + p { margin-top: 12px; }
         .prose a { color: var(--accent); }
         .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
         .pill { font-family: var(--mono); font-size: 11.5px; line-height: 18px; padding: 1px 7px; border-radius: 5px; background: var(--well); color: var(--text-2); }
@@ -268,7 +268,7 @@
                     <div class="section-head"><h2>About Me</h2><span class="section-index">01</span></div>
                     <div class="prose">
                         <p>I’m on NVIDIA’s <a href="https://developer.nvidia.com/physicsnemo" target="_blank" rel="noopener">PhysicsNeMo</a> team, building <a href="https://github.com/newton-physics/newton-neural" target="_blank" rel="noopener">Newton Neural</a>. I spend most of my time looking for orders-of-magnitude speedups in the computational workloads behind physics simulation and reinforcement learning. My work spans data-efficient learning, neural physics acceleration, algorithm design, and low-level GPU optimization. I’m interested in making things that are computationally expensive today run at a completely different scale.</p>
-                        <p>Before that, I worked on AI for design and optimization at Autodesk AI Lab, mostly with LLMs and VLMs.</p>
+                        <p>Before that, I was a Principal AI Research Scientist at Autodesk AI Lab, working on foundation models for CAD and AI for engineering design and optimization. My work focused on LLMs and VLMs, physical reasoning, large-scale synthetic data generation, and simulation-driven generative design. I also built distributed training pipelines and GPU-accelerated differentiable physics solvers.</p>
                     </div>
                 </div>
             </section>
